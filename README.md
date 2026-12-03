@@ -13,7 +13,7 @@ El material está organizado por semana para facilitar su revisión.
 | Semana 4 | Creando sentencias JOIN                                                            | [Semana 4](./Semana%204) |
 | Semana 5 | SubConsultas                                                                       | [Semana 5](./Semana%205) |
 | Semana 6 | Sentencias de Manipulación de Datos                                                | [Semana 6](./Semana%206) |
-| Semana 7 | ----                                                                               | [Semana 7](./Semana%207) |
+| Semana 7 | Optimizando consultas SQL                                                          | [Semana 7](./Semana%207) |
 | Semana 8 | ----                                                                               | [Semana 8](./Semana%208) |
 
 ## Herramientas
