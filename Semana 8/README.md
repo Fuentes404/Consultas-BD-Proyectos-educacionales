@@ -21,8 +21,8 @@ Se trabaja sobre la base de datos de la biblioteca del **DBMS COLLEGE**. Hasta a
 
 ## 🖼️ Modelo Relacional
 
-<!-- Reemplazar por la imagen del modelo relacional -->
-![Modelo Relacional](./Imagenes/PRY2205_Exp3_S8_Modelo_Relacional.png)
+<img width="1860" height="1057" alt="imagen" src="https://github.com/user-attachments/assets/43878567-63a2-40b6-8079-7f9929eef3a5" />
+
 
 ## 📂 Estructura del proyecto
 
